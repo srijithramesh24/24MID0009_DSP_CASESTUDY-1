@@ -1,0 +1,4 @@
+Model,Metric_1,Metric_2,Metric_3,Metric_4
+Linear / Time-Series Regression,MAE = 31.9324,RMSE = 39.6723,R² = 0.855,
+Logistic Regression,Accuracy = 0.957,Precision = 0.8951,Recall = 0.8533,F1 = 0.8737
+KNN Classification,Accuracy = 0.8,Precision = 0.8097,Recall = 0.8,F1 = 0.799
